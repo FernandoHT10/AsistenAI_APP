@@ -1,0 +1,11 @@
+<Window
+    x:Class="FlowApp.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ov="using:FlowApp.Overlay.Views"
+    Title="FlowApp" Height="450" Width="800">
+    <Grid>
+        <!-- The overlay view hosts the floating pill and region selector -->
+        <ov:OverlayView />
+    </Grid>
+</Window>

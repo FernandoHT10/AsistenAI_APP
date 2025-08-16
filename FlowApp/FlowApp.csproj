@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Target Windows 10 build 19041 or later -->
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <RootNamespace>FlowApp</RootNamespace>
+    <!-- Use WinUI 3 to build a Windows App SDK application -->
+    <UseWinUI>true</UseWinUI>
+    <!-- Enable preview features as the project uses some new APIs -->
+    <EnablePreviewFeatures>true</EnablePreviewFeatures>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.5.4" />
+  </ItemGroup>
+
+  <!-- Include XAML files as application definition and pages -->
+  <ItemGroup>
+    <Page Include="App.xaml" />
+    <Page Include="MainWindow.xaml" />
+    <Page Include="Overlay/OverlayView.xaml" />
+  </ItemGroup>
+
+  <!-- Include all C# files in the project directory and subdirectories -->
+  <ItemGroup>
+    <Compile Include="**\*.cs" Exclude="bin\**;obj\**" />
+  </ItemGroup>
+
+</Project>

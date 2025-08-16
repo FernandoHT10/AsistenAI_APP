@@ -1,0 +1,19 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.0
+MinimumVisualStudioVersion = 10.0.40219.1
+
+Project("{B0B84B84-9E27-4502-8A6F-3D8B1F20B1A5}") = "FlowApp", "FlowApp\FlowApp.csproj", "{30552EEC-3BF4-4C14-AF2B-497CEBB41DB3}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {30552EEC-3BF4-4C14-AF2B-497CEBB41DB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {30552EEC-3BF4-4C14-AF2B-497CEBB41DB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {30552EEC-3BF4-4C14-AF2B-497CEBB41DB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {30552EEC-3BF4-4C14-AF2B-497CEBB41DB3}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal
